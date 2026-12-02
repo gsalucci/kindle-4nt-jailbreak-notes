@@ -184,7 +184,19 @@ Working helper: [`scripts/sign-kindlet.sh`](scripts/sign-kindlet.sh).
 
 ---
 
-## 6. Gotchas that cost the most time
+## 6. Docs index
+
+| Doc | Contents |
+|---|---|
+| [docs/deviations-from-official-guides.md](docs/deviations-from-official-guides.md) | every place the official K4 guides are wrong/incomplete: diags quirks, 2025 certs, MRPI/K4, our failed hand-built `.bin` updates, busybox 1.7.2 gaps, filesystem traps |
+| [docs/ssh.md](docs/ssh.md) | root shell end to end: USBNetwork failure modes, cross-compiled dropbear 2024.86, the `static-pie` no-banner bug, `HOME=/tmp/root`, iptables `:22`, boot hook, `scp`/`sftp`, WiFi/sleep caveats |
+| [docs/kindlet-signing.md](docs/kindlet-signing.md) | fw‑4 Kindlet verification: JDK‑8-only bare PKCS#7, SHA‑256 digests, success checks, trust-store map, per-app signer pinning, personal-CA verdict |
+| [docs/ecosystem-2026.md](docs/ecosystem-2026.md) | launchers / alternative OS / readers that actually exist for this hardware in 2026, ranked |
+| [scripts/sign-kindlet.sh](scripts/sign-kindlet.sh) | JDK‑8 signing wrapper with self-check |
+
+---
+
+## 7. Gotchas that cost the most time
 
 | Symptom | Cause |
 |---|---|
@@ -200,7 +212,7 @@ Working helper: [`scripts/sign-kindlet.sh`](scripts/sign-kindlet.sh).
 
 ---
 
-## 7. Sources
+## 8. Sources
 
 * kindlemodding wiki — K4 jailbreak, KUAL, hotfix: <https://kindlemodding.org/jailbreaking/Legacy/K4-Jailbreak/>
 * MobileRead — K4 jailbreak thread: `mobileread.com/forums/showthread.php?t=191158`
